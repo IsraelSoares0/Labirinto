@@ -4,9 +4,8 @@ from pathlib import Path
 from maze_graph import generate_maze, render_ascii
 
 # ---- parâmetros do labirinto ----
-WIDTH, HEIGHT = 20, 10
-LOOP_PCT = 25
-W_MIN, W_MAX = 1.0, 10.0
+WIDTH, HEIGHT = 30, 30
+LOOP_PCT = 30
 SEED = 42
 OUTPUT = Path(__file__).parent.parent / "docs" / "data" / "maze.json"
 
@@ -26,9 +25,13 @@ def export_maze(maze, width, height, **meta):
 
 
 if __name__ == "__main__":
-    _, _, maze = generate_maze(WIDTH, HEIGHT, W_MIN, W_MAX, LOOP_PCT, seed=SEED)
-    data = export_maze(maze, WIDTH, HEIGHT, seed=SEED, loop_percentage=LOOP_PCT,
-                       weight_min=W_MIN, weight_max=W_MAX)
+    print("Informe o tamanho do labirinto: ")
+    WIDTH = int(input("Largura: "))
+    HEIGHT = int(input("Altura: "))
+    LOOP_PCT = int(input("Porcentagem de paredes retiradas: "))
+    
+    _, _, maze = generate_maze(WIDTH, HEIGHT, LOOP_PCT, seed=SEED)
+    data = export_maze(maze, WIDTH, HEIGHT, seed=SEED, loop_percentage=LOOP_PCT)
 
     OUTPUT.parent.mkdir(exist_ok=True)
     OUTPUT.write_text(json.dumps(data), encoding="utf-8")

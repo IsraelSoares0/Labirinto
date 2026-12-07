@@ -11,6 +11,12 @@
       font: 14px/1.4 system-ui, sans-serif; color: #e6e6e6;
       background: rgba(0, 0, 0, 0.55); border-radius: 6px; pointer-events: none;
     }
+    #panel {
+      position: fixed; top: 12px; right: 12px; padding: 8px 12px;
+      font: 14px/1.4 system-ui, sans-serif; color: #e6e6e6;
+      background: rgba(0, 0, 0, 0.55); border-radius: 6px;
+    }
+    #result { margin-top: 6px; white-space: pre; font-family: ui-monospace, monospace; font-size: 12px; }
   </style>
   <script type="importmap">
   {
@@ -23,6 +29,16 @@
 </head>
 <body>
   <div id="info">Carregando…</div>
+  <div id="panel">
+    <label>Algoritmo
+      <select id="algo">
+        <option value="astar">A*</option>
+        <option value="dijkstra">Dijkstra</option>
+      </select>
+    </label>
+    <button id="reset">Limpar</button>
+    <div id="result"></div>
+  </div>
   <script type="module" src="js/main.js"></script>
 </body>
 </html>
