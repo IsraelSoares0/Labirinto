@@ -17,6 +17,28 @@
       background: rgba(0, 0, 0, 0.55); border-radius: 6px;
     }
     #result { margin-top: 6px; white-space: pre; font-family: ui-monospace, monospace; font-size: 12px; }
+    #panel a { color: #9ecbff; }
+
+    /* ---- página de seleção ---- */
+    #menu {
+      max-width: 720px; margin: 0 auto; padding: 48px 24px; height: 100%;
+      box-sizing: border-box; overflow-y: auto;
+      font: 15px/1.5 system-ui, sans-serif; color: #e6e6e6;
+    }
+    #menu h1 { margin: 0 0 4px; font-size: 28px; }
+    #menu p { margin: 0 0 24px; color: #9aa4b0; }
+    #maze-list {
+      list-style: none; margin: 0; padding: 0;
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px;
+    }
+    #maze-list a {
+      display: block; padding: 14px 16px; border-radius: 8px; text-decoration: none; color: inherit;
+      background: #1c2129; border: 1px solid #2b313a;
+    }
+    #maze-list a:hover, #maze-list a:focus-visible { border-color: #ffc857; background: #232933; }
+    #maze-list strong { display: block; font-size: 18px; }
+    #maze-list span { color: #9aa4b0; font-size: 13px; }
+    [hidden] { display: none !important; }
   </style>
   <script type="importmap">
   {
@@ -28,8 +50,15 @@
   </script>
 </head>
 <body>
-  <div id="info">Carregando…</div>
-  <div id="panel">
+  <div id="menu" hidden>
+    <h1>Labirinto 3D</h1>
+    <p>Escolha um labirinto.</p>
+    <ul id="maze-list"></ul>
+  </div>
+
+  <div id="info" hidden>Carregando…</div>
+  <div id="panel" hidden>
+    <a href="./">← Labirintos</a>
     <label>Algoritmo
       <select id="algo">
         <option value="astar">A*</option>

@@ -1,0 +1,44 @@
+[
+  {
+    "file": "maze_5x10_5pct.json",
+    "width": 5,
+    "height": 10,
+    "loop_percentage": 5,
+    "seed": 42
+  },
+  {
+    "file": "maze_5x10_30pct.json",
+    "width": 5,
+    "height": 10,
+    "loop_percentage": 30,
+    "seed": 42
+  },
+  {
+    "file": "maze_20x20_15pct.json",
+    "width": 20,
+    "height": 20,
+    "loop_percentage": 15,
+    "seed": 42
+  },
+  {
+    "file": "maze_20x20_60pct.json",
+    "width": 20,
+    "height": 20,
+    "loop_percentage": 60,
+    "seed": 42
+  },
+  {
+    "file": "maze_50x50_5pct.json",
+    "width": 50,
+    "height": 50,
+    "loop_percentage": 5,
+    "seed": 42
+  },
+  {
+    "file": "maze_50x50_25pct.json",
+    "width": 50,
+    "height": 50,
+    "loop_percentage": 25,
+    "seed": 42
+  }
+]
