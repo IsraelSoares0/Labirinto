@@ -14,6 +14,13 @@
     "seed": 42
   },
   {
+    "file": "maze_20x20_0pct.json",
+    "width": 20,
+    "height": 20,
+    "loop_percentage": 0,
+    "seed": 42
+  },
+  {
     "file": "maze_20x20_15pct.json",
     "width": 20,
     "height": 20,
@@ -25,6 +32,13 @@
     "width": 20,
     "height": 20,
     "loop_percentage": 60,
+    "seed": 42
+  },
+  {
+    "file": "maze_30x20_5pct.json",
+    "width": 30,
+    "height": 20,
+    "loop_percentage": 5,
     "seed": 42
   },
   {
