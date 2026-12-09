@@ -10,11 +10,9 @@
 
 ## Equipe
 
-| Nome completo | Matrícula | Participação no trabalho |
-| --- | --- | --- |
-| Nome Completo da Pessoa 1 | 20260000001 | Coleta e preparação dos dados, testes |
-| Nome Completo da Pessoa 2 | 20260000002 | Algoritmos e validação com NetworkX |
-| Nome Completo da Pessoa 3 | 20260000003 | Página web e vídeo |
+| Nome completo | Matrícula |
+| --- | --- |
+| Israel Soares de Castro Filho | 20250070780
 
 ## O problema
 
@@ -140,12 +138,3 @@ O uso de IA é permitido no projeto, desde que declarado. A tabela abaixo é a d
 | Claude (Anthropic), modelos Fable 5.2 e Opus 5.5 | Notebook de obtenção dos dados | Pedido de um notebook para baixar o campus do OpenStreetMap e convertê-lo em 3D | Executado no Colab, com correções a cada erro encontrado |
 | Claude (Anthropic), modelo Fable 5.2 | Script de dados, página web e testes | Pedido de uma página em camadas com Dijkstra, A\* e Kruskal no navegador, e depois da troca do exemplo de Kruskal pelo da passarela coberta | Resultados comparados com o NetworkX pelos testes em `tests/` e página conferida visualmente |
 | Claude (Anthropic), modelo Fable 5.2 | Este README | Redação da primeira versão | Lido e ajustado pelo professor |
-
-## Lista de conferência da entrega
-
-- [ ] README com nome completo dos integrantes e a divisão do trabalho
-- [ ] Link da página web funcionando
-- [ ] Link do vídeo de até 15 minutos, com todos os integrantes e a câmera aberta
-- [ ] Declaração de uso de IA preenchida
-- [ ] Instruções para reproduzir os resultados
-- [ ] Submissão feita com o link deste repositório

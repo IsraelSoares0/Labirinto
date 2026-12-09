@@ -48,12 +48,11 @@ class MinHeap {
   }
 }
 
-/** Heurística de Manhattan. minStep = menor custo de um passo (1.0 no projeto). */
+/** Heurística de Manhattan. minStep = menor custo de um passo. */
 export function manhattan(a, b, minStep = 1) {
   const [ax, ay] = a.split(",").map(Number);
   const [bx, by] = b.split(",").map(Number);
   return (Math.abs(ax - bx) + Math.abs(ay - by)) * minStep;
-  // Com andares/elevadores, some aqui o termo de z sem superestimar o custo do elevador.
 }
 
 /**
