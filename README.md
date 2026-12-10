@@ -2,7 +2,7 @@
 
 > Projeto final de DCA3702 (Algoritmos e Estrutura de Dados II, UFRN).
 
-**Página interativa** → `https://israelsoares0.github.io/Labirinto/`
+**Página interativa** → `https://israelsoares0.github.io/Projeto_Labirinto/`
 **Vídeo de apresentação (até 15 min)** → `https://youtu.be/-kqIPCJKsQI`
 
 ## Equipe
