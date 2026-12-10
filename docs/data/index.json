@@ -56,9 +56,9 @@
     "seed": 42
   },
   {
-    "file": "maze_1000x1000_20pct.json",
-    "width": 1000,
-    "height": 1000,
+    "file": "maze_100x100_20pct.json",
+    "width": 100,
+    "height": 100,
     "loop_percentage": 20,
     "seed": 42
   }
