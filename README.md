@@ -196,3 +196,4 @@ python -m http.server 8000 --directory docs
 | --- | --- | --- | --- |
 | Claude (Anthropic), modelo Opus 5.5 | Página web (`docs/`) | Geração da página de seleção, do visualizador 3D e da animação das buscas | Página conferida visualmente com os labirintos gerados |
 | Claude (Anthropic), modelo Opus 5.5 | Código em geral | Resolução de problemas e erros encontrados no código | Correções testadas executando o gerador e a página |
+| Claude (Anthropic), modelo Opus 5.5 | Documentação | Geração deste README | Revisão e correções do texto gerado |
